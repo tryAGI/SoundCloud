@@ -192,6 +192,12 @@ namespace SoundCloud
         public int? TrackCount { get; set; }
 
         /// <summary>
+        /// Whether the user can upload right now, with their remaining uploads and upload duration. `null` when eligibility could not be determined, which is different from `upload_allowed: false`.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("upload_eligibility")]
+        public global::SoundCloud.MeUploadEligibility? UploadEligibility { get; set; }
+
+        /// <summary>
         /// upload seconds left.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("upload_seconds_left")]
@@ -317,6 +323,9 @@ namespace SoundCloud
         /// <param name="trackCount">
         /// number of public tracks.
         /// </param>
+        /// <param name="uploadEligibility">
+        /// Whether the user can upload right now, with their remaining uploads and upload duration. `null` when eligibility could not be determined, which is different from `upload_allowed: false`.
+        /// </param>
         /// <param name="uploadSecondsLeft">
         /// upload seconds left.
         /// </param>
@@ -365,6 +374,7 @@ namespace SoundCloud
             int? repostsCount,
             global::System.Collections.Generic.IList<byte[]>? subscriptions,
             int? trackCount,
+            global::SoundCloud.MeUploadEligibility? uploadEligibility,
             int? uploadSecondsLeft,
             string? uri,
             string? username,
@@ -400,6 +410,7 @@ namespace SoundCloud
             this.RepostsCount = repostsCount;
             this.Subscriptions = subscriptions;
             this.TrackCount = trackCount;
+            this.UploadEligibility = uploadEligibility;
             this.UploadSecondsLeft = uploadSecondsLeft;
             this.Uri = uri;
             this.Username = username;

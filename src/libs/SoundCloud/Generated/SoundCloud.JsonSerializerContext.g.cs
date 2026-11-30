@@ -282,6 +282,7 @@ namespace SoundCloud
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.MeQuota))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.MeSubscription))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.MeSubscriptionProduct))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.MeUploadEligibility))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.Users))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::SoundCloud.User?>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.Track))]
