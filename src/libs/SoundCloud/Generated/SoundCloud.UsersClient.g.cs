@@ -42,7 +42,7 @@ namespace SoundCloud
         /// </summary>
         public global::System.Text.Json.Serialization.JsonSerializerContext JsonSerializerContext
         {
-            get => JsonSerializerContextProvider?.Value ?? global::SoundCloud.UsersSourceGenerationContext.Default;
+            get => JsonSerializerContextProvider?.Value ?? global::SoundCloud.SourceGenerationContext.Default;
             set => JsonSerializerContextProvider = new(() => value);
         }
 

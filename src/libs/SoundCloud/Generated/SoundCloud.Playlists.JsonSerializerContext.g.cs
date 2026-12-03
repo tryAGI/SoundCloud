@@ -130,13 +130,14 @@ namespace SoundCloud
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
             options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.User, object>());
+            options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.User, object>());
+            options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.User, object>());
+            options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<object, global::SoundCloud.User>());
+            options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<object, global::SoundCloud.User>());
             options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<object, global::SoundCloud.User>());
             options.Converters.Add(new global::SoundCloud.JsonConverters.AnyOfJsonConverter<global::SoundCloud.Track, global::SoundCloud.Playlist>());
             options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.CreateUpdatePlaylistFormRequest, object>());
             options.Converters.Add(new global::SoundCloud.JsonConverters.OneOfJsonConverter<string, double?>());
-            options.Converters.Add(new global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>());
-            options.Converters.Add(new global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>());
-            options.Converters.Add(new global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>());
             options.Converters.Add(new global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>());
             options.Converters.Add(new global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>());
             options.Converters.Add(new global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>());
