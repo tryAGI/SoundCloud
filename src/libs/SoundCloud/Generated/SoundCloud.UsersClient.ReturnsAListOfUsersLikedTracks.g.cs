@@ -1,8 +1,6 @@
 
 #nullable enable
 
-#pragma warning disable CS0618 // Type or member is obsolete
-
 namespace SoundCloud
 {
     public partial class UsersClient
@@ -63,7 +61,7 @@ namespace SoundCloud
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::SoundCloud.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>> ReturnsAListOfUsersLikedTracksAsync(
+        public async global::System.Threading.Tasks.Task<global::SoundCloud.LikesTracks> ReturnsAListOfUsersLikedTracksAsync(
             string userUrn,
             global::System.Collections.Generic.IList<global::SoundCloud.GetUsersLikesTracksAcces>? access = default,
             int? limit = default,
@@ -96,7 +94,7 @@ namespace SoundCloud
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::SoundCloud.ApiException"></exception>
-        public async global::System.Threading.Tasks.Task<global::SoundCloud.AutoSDKHttpResponse<global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>>> ReturnsAListOfUsersLikedTracksAsResponseAsync(
+        public async global::System.Threading.Tasks.Task<global::SoundCloud.AutoSDKHttpResponse<global::SoundCloud.LikesTracks>> ReturnsAListOfUsersLikedTracksAsResponseAsync(
             string userUrn,
             global::System.Collections.Generic.IList<global::SoundCloud.GetUsersLikesTracksAcces>? access = default,
             int? limit = default,
@@ -499,9 +497,9 @@ namespace SoundCloud
                                 {
                                     __response.EnsureSuccessStatusCode();
 
-                                    var __value = global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>.FromJson(__content, JsonSerializerContext) ??
+                                    var __value = global::SoundCloud.LikesTracks.FromJson(__content, JsonSerializerContext) ??
                                         throw new global::System.InvalidOperationException($"Response deserialization failed for \"{__content}\" ");
-                                    return new global::SoundCloud.AutoSDKHttpResponse<global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>>(
+                                    return new global::SoundCloud.AutoSDKHttpResponse<global::SoundCloud.LikesTracks>(
                                         statusCode: __response.StatusCode,
                                         headers: global::SoundCloud.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,
@@ -531,9 +529,9 @@ namespace SoundCloud
                 #endif
                                     ).ConfigureAwait(false);
 
-                                    var __value = await global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
+                                    var __value = await global::SoundCloud.LikesTracks.FromJsonStreamAsync(__content, JsonSerializerContext).ConfigureAwait(false) ??
                                         throw new global::System.InvalidOperationException("Response deserialization failed.");
-                                    return new global::SoundCloud.AutoSDKHttpResponse<global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>>(
+                                    return new global::SoundCloud.AutoSDKHttpResponse<global::SoundCloud.LikesTracks>(
                                         statusCode: __response.StatusCode,
                                         headers: global::SoundCloud.AutoSDKHttpResponse.CreateHeaders(__response),
                                         requestUri: __response.RequestMessage?.RequestUri,

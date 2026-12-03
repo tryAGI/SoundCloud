@@ -84,6 +84,14 @@ namespace SoundCloud
 
             typeof(global::SoundCloud.JsonConverters.TrackAccessNullableJsonConverter),
 
+            typeof(global::SoundCloud.JsonConverters.TrackWithLikedAtVariant1AccessJsonConverter),
+
+            typeof(global::SoundCloud.JsonConverters.TrackWithLikedAtVariant1AccessNullableJsonConverter),
+
+            typeof(global::SoundCloud.JsonConverters.LikesTracksCollectionItemVariant1AccessJsonConverter),
+
+            typeof(global::SoundCloud.JsonConverters.LikesTracksCollectionItemVariant1AccessNullableJsonConverter),
+
             typeof(global::SoundCloud.JsonConverters.GetMeActivitiesAccesJsonConverter),
 
             typeof(global::SoundCloud.JsonConverters.GetMeActivitiesAccesNullableJsonConverter),
@@ -168,9 +176,29 @@ namespace SoundCloud
 
             typeof(global::SoundCloud.JsonConverters.TrackCreationLimitedJsonConverter),
 
+            typeof(global::SoundCloud.JsonConverters.TrackWithLikedAtJsonConverter),
+
+            typeof(global::SoundCloud.JsonConverters.PlaylistWithLikedAtJsonConverter),
+
+            typeof(global::SoundCloud.JsonConverters.SystemPlaylistWithLikedAtJsonConverter),
+
+            typeof(global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.User, object>),
+
+            typeof(global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.User, object>),
+
+            typeof(global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.LikesTracksCollectionItemVariant1, global::SoundCloud.LikesTracksCollectionItemVariant2>),
+
             typeof(global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.User, object>),
 
             typeof(global::SoundCloud.JsonConverters.AllOfJsonConverter<object, global::SoundCloud.User>),
+
+            typeof(global::SoundCloud.JsonConverters.AllOfJsonConverter<object, global::SoundCloud.User>),
+
+            typeof(global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.LikesPlaylistsCollectionItemVariant1, global::SoundCloud.LikesPlaylistsCollectionItemVariant2>),
+
+            typeof(global::SoundCloud.JsonConverters.AllOfJsonConverter<object, global::SoundCloud.User>),
+
+            typeof(global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1, global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2>),
 
             typeof(global::SoundCloud.JsonConverters.AnyOfJsonConverter<global::SoundCloud.Track, global::SoundCloud.Playlist>),
 
@@ -184,12 +212,6 @@ namespace SoundCloud
 
             typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>),
 
-            typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>),
-
-            typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Playlists, global::System.Collections.Generic.IList<global::SoundCloud.Playlist>>),
-
-            typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.SystemPlaylists, global::System.Collections.Generic.IList<global::SoundCloud.SystemPlaylist>>),
-
             typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Playlists, global::System.Collections.Generic.IList<global::SoundCloud.Playlist>>),
 
             typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>),
@@ -206,17 +228,9 @@ namespace SoundCloud
 
             typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>),
 
-            typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>),
-
             typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Playlists, global::System.Collections.Generic.IList<global::SoundCloud.Playlist>>),
 
             typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>),
-
-            typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>),
-
-            typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Playlists, global::System.Collections.Generic.IList<global::SoundCloud.Playlist>>),
-
-            typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.SystemPlaylists, global::System.Collections.Generic.IList<global::SoundCloud.SystemPlaylist>>),
 
             typeof(global::SoundCloud.JsonConverters.OneOfJsonConverter<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>),
 
@@ -291,11 +305,37 @@ namespace SoundCloud
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.AllOf<global::SoundCloud.User, object>), TypeInfoPropertyName = "AllOfUserObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(object))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.TrackAccess), TypeInfoPropertyName = "TrackAccess2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.TrackWithLikedAt), TypeInfoPropertyName = "TrackWithLikedAt2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.TrackWithLikedAtVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.TrackWithLikedAtVariant1Access), TypeInfoPropertyName = "TrackWithLikedAtVariant1Access2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.TrackWithLikedAtVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.LikesTracks))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::SoundCloud.AllOf<global::SoundCloud.LikesTracksCollectionItemVariant1, global::SoundCloud.LikesTracksCollectionItemVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.AllOf<global::SoundCloud.LikesTracksCollectionItemVariant1, global::SoundCloud.LikesTracksCollectionItemVariant2>), TypeInfoPropertyName = "AllOfLikesTracksCollectionItemVariant1LikesTracksCollectionItemVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.LikesTracksCollectionItemVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.LikesTracksCollectionItemVariant1Access), TypeInfoPropertyName = "LikesTracksCollectionItemVariant1Access2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.LikesTracksCollectionItemVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.Tracks))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::SoundCloud.Track>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.Playlist))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.AllOf<object, global::SoundCloud.User>), TypeInfoPropertyName = "AllOfObjectUser2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.PlaylistWithLikedAt), TypeInfoPropertyName = "PlaylistWithLikedAt2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.PlaylistWithLikedAtVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.PlaylistWithLikedAtVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.LikesPlaylists))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::SoundCloud.AllOf<global::SoundCloud.LikesPlaylistsCollectionItemVariant1, global::SoundCloud.LikesPlaylistsCollectionItemVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.AllOf<global::SoundCloud.LikesPlaylistsCollectionItemVariant1, global::SoundCloud.LikesPlaylistsCollectionItemVariant2>), TypeInfoPropertyName = "AllOfLikesPlaylistsCollectionItemVariant1LikesPlaylistsCollectionItemVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.LikesPlaylistsCollectionItemVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.LikesPlaylistsCollectionItemVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.SystemPlaylist))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.SystemPlaylistWithLikedAt), TypeInfoPropertyName = "SystemPlaylistWithLikedAt2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.SystemPlaylistWithLikedAtVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.SystemPlaylistWithLikedAtVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.LikesSystemPlaylists))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::SoundCloud.AllOf<global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1, global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.AllOf<global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1, global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2>), TypeInfoPropertyName = "AllOfLikesSystemPlaylistsCollectionItemVariant1LikesSystemPlaylistsCollectionItemVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.SystemPlaylists))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::SoundCloud.SystemPlaylist>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.Playlists))]
@@ -359,12 +399,14 @@ namespace SoundCloud
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.GetUsersRepostsTracksAcces), TypeInfoPropertyName = "GetUsersRepostsTracksAcces2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>), TypeInfoPropertyName = "OneOfTracksIListTrack2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.OneOf<global::SoundCloud.Playlists, global::System.Collections.Generic.IList<global::SoundCloud.Playlist>>), TypeInfoPropertyName = "OneOfPlaylistsIListPlaylist2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.OneOf<global::SoundCloud.SystemPlaylists, global::System.Collections.Generic.IList<global::SoundCloud.SystemPlaylist>>), TypeInfoPropertyName = "OneOfSystemPlaylistsIListSystemPlaylist2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.CreateUpdatePlaylistRequestPlaylistTrack>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.ErrorError>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<byte[]>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.User?>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.AllOf<global::SoundCloud.LikesTracksCollectionItemVariant1, global::SoundCloud.LikesTracksCollectionItemVariant2>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.Track>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.AllOf<global::SoundCloud.LikesPlaylistsCollectionItemVariant1, global::SoundCloud.LikesPlaylistsCollectionItemVariant2>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.AllOf<global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1, global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.SystemPlaylist>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.Playlist>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.ActivitiesCollectionItem>))]
@@ -390,7 +432,6 @@ namespace SoundCloud
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::SoundCloud.GetUsersRepostsTracksAcces>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.List<global::SoundCloud.Track>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.OneOf<global::SoundCloud.Playlists, global::System.Collections.Generic.List<global::SoundCloud.Playlist>>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::SoundCloud.OneOf<global::SoundCloud.SystemPlaylists, global::System.Collections.Generic.List<global::SoundCloud.SystemPlaylist>>))]
     public sealed partial class SourceGenerationContext : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }

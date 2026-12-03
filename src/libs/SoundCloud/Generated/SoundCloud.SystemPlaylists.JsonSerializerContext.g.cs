@@ -101,6 +101,10 @@ namespace SoundCloud
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
             options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.User, object>());
+            options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.User, object>());
+            options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<global::SoundCloud.User, object>());
+            options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<object, global::SoundCloud.User>());
+            options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<object, global::SoundCloud.User>());
             options.Converters.Add(new global::SoundCloud.JsonConverters.AllOfJsonConverter<object, global::SoundCloud.User>());
             options.Converters.Add(new global::SoundCloud.JsonConverters.OneOfJsonConverter<string, double?>());
             options.Converters.Add(new global::SoundCloud.JsonConverters.UnixTimestampJsonConverter());

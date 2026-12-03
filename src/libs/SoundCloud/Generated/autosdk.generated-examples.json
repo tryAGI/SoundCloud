@@ -72,7 +72,7 @@
       "Slug": "returns-a-list-of-favorited-or-liked-playlists-of-the-authenticated-user",
       "Description": "Generated from OpenAPI examples.",
       "Language": "csharp",
-      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Me.ReturnsAListOfFavoritedOrLikedPlaylistsOfTheAuthenticatedUserAsync(\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/Playlist/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
+      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Me.ReturnsAListOfFavoritedOrLikedPlaylistsOfTheAuthenticatedUserAsync(\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/PlaylistWithLikedAt/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
       "Format": "sdk",
       "OperationId": "ReturnsAListOfFavoritedOrLikedPlaylistsOfTheAuthenticatedUser",
       "Setup": "This example assumes \u0060using SoundCloud;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
@@ -83,7 +83,7 @@
       "Slug": "returns-a-list-of-favorited-or-liked-tracks-of-the-authenticated-user",
       "Description": "Generated from OpenAPI examples.",
       "Language": "csharp",
-      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Me.ReturnsAListOfFavoritedOrLikedTracksOfTheAuthenticatedUserAsync(\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/Track/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
+      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Me.ReturnsAListOfFavoritedOrLikedTracksOfTheAuthenticatedUserAsync(\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/TrackWithLikedAt/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
       "Format": "sdk",
       "OperationId": "ReturnsAListOfFavoritedOrLikedTracksOfTheAuthenticatedUser",
       "Setup": "This example assumes \u0060using SoundCloud;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
@@ -94,7 +94,7 @@
       "Slug": "returns-a-list-of-liked-system-playlists-stations-of-the-authenticated-user",
       "Description": "Generated from OpenAPI examples.",
       "Language": "csharp",
-      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Me.ReturnsAListOfLikedSystemPlaylistsStationsOfTheAuthenticatedUserAsync(\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/SystemPlaylist/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
+      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Me.ReturnsAListOfLikedSystemPlaylistsStationsOfTheAuthenticatedUserAsync(\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/SystemPlaylistWithLikedAt/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
       "Format": "sdk",
       "OperationId": "ReturnsAListOfLikedSystemPlaylistsStationsOfTheAuthenticatedUser",
       "Setup": "This example assumes \u0060using SoundCloud;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
@@ -545,7 +545,7 @@
       "Slug": "returns-a-list-of-user-s-liked-playlists",
       "Description": "Generated from OpenAPI examples.",
       "Language": "csharp",
-      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Users.ReturnsAListOfUsersLikedPlaylistsAsync(\n    userUrn: \u0022soundcloud:users:948745750\u0022,\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/Playlist/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
+      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Users.ReturnsAListOfUsersLikedPlaylistsAsync(\n    userUrn: \u0022soundcloud:users:948745750\u0022,\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/PlaylistWithLikedAt/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
       "Format": "sdk",
       "OperationId": "ReturnsAListOfUsersLikedPlaylists",
       "Setup": "This example assumes \u0060using SoundCloud;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
@@ -556,7 +556,7 @@
       "Slug": "returns-a-list-of-user-s-liked-system-playlists-stations",
       "Description": "Generated from OpenAPI examples.",
       "Language": "csharp",
-      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Users.ReturnsAListOfUsersLikedSystemPlaylistsStationsAsync(\n    userUrn: \u0022soundcloud:users:948745750\u0022,\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/SystemPlaylist/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
+      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Users.ReturnsAListOfUsersLikedSystemPlaylistsStationsAsync(\n    userUrn: \u0022soundcloud:users:948745750\u0022,\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/SystemPlaylistWithLikedAt/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
       "Format": "sdk",
       "OperationId": "ReturnsAListOfUsersLikedSystemPlaylistsStations",
       "Setup": "This example assumes \u0060using SoundCloud;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
@@ -567,7 +567,7 @@
       "Slug": "returns-a-list-of-user-s-liked-tracks",
       "Description": "Generated from OpenAPI examples.",
       "Language": "csharp",
-      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Users.ReturnsAListOfUsersLikedTracksAsync(\n    userUrn: \u0022soundcloud:users:948745750\u0022,\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/Track/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
+      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Users.ReturnsAListOfUsersLikedTracksAsync(\n    userUrn: \u0022soundcloud:users:948745750\u0022,\n    limit: 2,\n    linkedPartitioning: true\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/TrackWithLikedAt/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
       "Format": "sdk",
       "OperationId": "ReturnsAListOfUsersLikedTracks",
       "Setup": "This example assumes \u0060using SoundCloud;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."

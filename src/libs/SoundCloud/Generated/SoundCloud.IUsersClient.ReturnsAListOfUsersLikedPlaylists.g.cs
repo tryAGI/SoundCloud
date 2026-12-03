@@ -1,7 +1,5 @@
 #nullable enable
 
-#pragma warning disable CS0618 // Type or member is obsolete
-
 namespace SoundCloud
 {
     public partial interface IUsersClient
@@ -17,7 +15,7 @@ namespace SoundCloud
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::SoundCloud.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::SoundCloud.OneOf<global::SoundCloud.Playlists, global::System.Collections.Generic.IList<global::SoundCloud.Playlist>>> ReturnsAListOfUsersLikedPlaylistsAsync(
+        global::System.Threading.Tasks.Task<global::SoundCloud.LikesPlaylists> ReturnsAListOfUsersLikedPlaylistsAsync(
             string userUrn,
             int? limit = default,
             bool? linkedPartitioning = default,
@@ -34,7 +32,7 @@ namespace SoundCloud
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::SoundCloud.ApiException"></exception>
-        global::System.Threading.Tasks.Task<global::SoundCloud.AutoSDKHttpResponse<global::SoundCloud.OneOf<global::SoundCloud.Playlists, global::System.Collections.Generic.IList<global::SoundCloud.Playlist>>>> ReturnsAListOfUsersLikedPlaylistsAsResponseAsync(
+        global::System.Threading.Tasks.Task<global::SoundCloud.AutoSDKHttpResponse<global::SoundCloud.LikesPlaylists>> ReturnsAListOfUsersLikedPlaylistsAsResponseAsync(
             string userUrn,
             int? limit = default,
             bool? linkedPartitioning = default,
