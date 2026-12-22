@@ -314,339 +314,387 @@ namespace SoundCloud
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.Tracks? Type69 { get; set; }
+        public global::SoundCloud.UserWithFollowedAt? Type69 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.Track>? Type70 { get; set; }
+        public global::SoundCloud.UserWithFollowedAtVariant1? Type70 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.Playlist? Type71 { get; set; }
+        public global::SoundCloud.UserWithFollowedAtVariant1Subscription? Type71 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.AllOf<object, global::SoundCloud.User>? Type72 { get; set; }
+        public global::SoundCloud.UserWithFollowedAtVariant1SubscriptionProduct? Type72 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.PlaylistWithLikedAt? Type73 { get; set; }
+        public global::SoundCloud.UserWithFollowedAtVariant2? Type73 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.PlaylistWithLikedAtVariant1? Type74 { get; set; }
+        public global::SoundCloud.Followers? Type74 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.PlaylistWithLikedAtVariant2? Type75 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.AllOf<global::SoundCloud.FollowersCollectionItemVariant1, global::SoundCloud.FollowersCollectionItemVariant2>>? Type75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.LikesPlaylists? Type76 { get; set; }
+        public global::SoundCloud.AllOf<global::SoundCloud.FollowersCollectionItemVariant1, global::SoundCloud.FollowersCollectionItemVariant2>? Type76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.AllOf<global::SoundCloud.LikesPlaylistsCollectionItemVariant1, global::SoundCloud.LikesPlaylistsCollectionItemVariant2>>? Type77 { get; set; }
+        public global::SoundCloud.FollowersCollectionItemVariant1? Type77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.AllOf<global::SoundCloud.LikesPlaylistsCollectionItemVariant1, global::SoundCloud.LikesPlaylistsCollectionItemVariant2>? Type78 { get; set; }
+        public global::SoundCloud.FollowersCollectionItemVariant1Subscription? Type78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.LikesPlaylistsCollectionItemVariant1? Type79 { get; set; }
+        public global::SoundCloud.FollowersCollectionItemVariant1SubscriptionProduct? Type79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.LikesPlaylistsCollectionItemVariant2? Type80 { get; set; }
+        public global::SoundCloud.FollowersCollectionItemVariant2? Type80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.SystemPlaylist? Type81 { get; set; }
+        public global::SoundCloud.Tracks? Type81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.SystemPlaylistWithLikedAt? Type82 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.Track>? Type82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.SystemPlaylistWithLikedAtVariant1? Type83 { get; set; }
+        public global::SoundCloud.Playlist? Type83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.SystemPlaylistWithLikedAtVariant2? Type84 { get; set; }
+        public global::SoundCloud.AllOf<object, global::SoundCloud.User>? Type84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.LikesSystemPlaylists? Type85 { get; set; }
+        public global::SoundCloud.PlaylistWithLikedAt? Type85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.AllOf<global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1, global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2>>? Type86 { get; set; }
+        public global::SoundCloud.PlaylistWithLikedAtVariant1? Type86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.AllOf<global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1, global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2>? Type87 { get; set; }
+        public global::SoundCloud.PlaylistWithLikedAtVariant2? Type87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1? Type88 { get; set; }
+        public global::SoundCloud.LikesPlaylists? Type88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2? Type89 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.AllOf<global::SoundCloud.LikesPlaylistsCollectionItemVariant1, global::SoundCloud.LikesPlaylistsCollectionItemVariant2>>? Type89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.SystemPlaylists? Type90 { get; set; }
+        public global::SoundCloud.AllOf<global::SoundCloud.LikesPlaylistsCollectionItemVariant1, global::SoundCloud.LikesPlaylistsCollectionItemVariant2>? Type90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.SystemPlaylist>? Type91 { get; set; }
+        public global::SoundCloud.LikesPlaylistsCollectionItemVariant1? Type91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.Playlists? Type92 { get; set; }
+        public global::SoundCloud.LikesPlaylistsCollectionItemVariant2? Type92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.Playlist>? Type93 { get; set; }
+        public global::SoundCloud.SystemPlaylist? Type93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.Activities? Type94 { get; set; }
+        public global::SoundCloud.SystemPlaylistWithLikedAt? Type94 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.ActivitiesCollectionItem>? Type95 { get; set; }
+        public global::SoundCloud.SystemPlaylistWithLikedAtVariant1? Type95 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.ActivitiesCollectionItem? Type96 { get; set; }
+        public global::SoundCloud.SystemPlaylistWithLikedAtVariant2? Type96 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.AnyOf<global::SoundCloud.Track, global::SoundCloud.Playlist>? Type97 { get; set; }
+        public global::SoundCloud.LikesSystemPlaylists? Type97 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.WebProfile>? Type98 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.AllOf<global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1, global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2>>? Type98 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.WebProfile? Type99 { get; set; }
+        public global::SoundCloud.AllOf<global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1, global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2>? Type99 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.Comment? Type100 { get; set; }
+        public global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1? Type100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.CommentUser? Type101 { get; set; }
+        public global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2? Type101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.Comments? Type102 { get; set; }
+        public global::SoundCloud.SystemPlaylists? Type102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.Comment>? Type103 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.SystemPlaylist>? Type103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.Streams? Type104 { get; set; }
+        public global::SoundCloud.Playlists? Type104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.AllOf<global::SoundCloud.TrackDataRequest, object>? Type105 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.Playlist>? Type105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.AllOf<global::SoundCloud.CreateUpdatePlaylistFormRequest, object>? Type106 { get; set; }
+        public global::SoundCloud.Activities? Type106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.CreateTracksCommentsRequest? Type107 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.ActivitiesCollectionItem>? Type107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.CreateTracksCommentsRequestComment? Type108 { get; set; }
+        public global::SoundCloud.ActivitiesCollectionItem? Type108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.OneOf<string, double?>? Type109 { get; set; }
+        public global::SoundCloud.AnyOf<global::SoundCloud.Track, global::SoundCloud.Playlist>? Type109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeActivitiesAcces>? Type110 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.WebProfile>? Type110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetMeActivitiesAcces? Type111 { get; set; }
+        public global::SoundCloud.WebProfile? Type111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeActivitiesAllOwnAcces>? Type112 { get; set; }
+        public global::SoundCloud.Comment? Type112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetMeActivitiesAllOwnAcces? Type113 { get; set; }
+        public global::SoundCloud.CommentUser? Type113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeActivitiesTracksAcces>? Type114 { get; set; }
+        public global::SoundCloud.Comments? Type114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetMeActivitiesTracksAcces? Type115 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.Comment>? Type115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeFeedAcces>? Type116 { get; set; }
+        public global::SoundCloud.Streams? Type116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetMeFeedAcces? Type117 { get; set; }
+        public global::SoundCloud.AllOf<global::SoundCloud.TrackDataRequest, object>? Type117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeFeedTracksAcces>? Type118 { get; set; }
+        public global::SoundCloud.AllOf<global::SoundCloud.CreateUpdatePlaylistFormRequest, object>? Type118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetMeFeedTracksAcces? Type119 { get; set; }
+        public global::SoundCloud.CreateTracksCommentsRequest? Type119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeRecentlyPlayedTracksAcces>? Type120 { get; set; }
+        public global::SoundCloud.CreateTracksCommentsRequestComment? Type120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetMeRecentlyPlayedTracksAcces? Type121 { get; set; }
+        public global::SoundCloud.OneOf<string, double?>? Type121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeLikesTracksAcces>? Type122 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeActivitiesAcces>? Type122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetMeLikesTracksAcces? Type123 { get; set; }
+        public global::SoundCloud.GetMeActivitiesAcces? Type123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeFollowingsTracksAcces>? Type124 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeActivitiesAllOwnAcces>? Type124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetMeFollowingsTracksAcces? Type125 { get; set; }
+        public global::SoundCloud.GetMeActivitiesAllOwnAcces? Type125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetMeTracksSort? Type126 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeActivitiesTracksAcces>? Type126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeRepostsTracksAcces>? Type127 { get; set; }
+        public global::SoundCloud.GetMeActivitiesTracksAcces? Type127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetMeRepostsTracksAcces? Type128 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeFeedAcces>? Type128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetTracksBpm? Type129 { get; set; }
+        public global::SoundCloud.GetMeFeedAcces? Type129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetTracksDuration? Type130 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeFeedTracksAcces>? Type130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetTracksCreatedAt? Type131 { get; set; }
+        public global::SoundCloud.GetMeFeedTracksAcces? Type131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetTracksAcces>? Type132 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeRecentlyPlayedTracksAcces>? Type132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetTracksAcces? Type133 { get; set; }
+        public global::SoundCloud.GetMeRecentlyPlayedTracksAcces? Type133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetPlaylistsAcces>? Type134 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeLikesTracksAcces>? Type134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetPlaylistsAcces? Type135 { get; set; }
+        public global::SoundCloud.GetMeLikesTracksAcces? Type135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetPlaylistsTracksAcces>? Type136 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeFollowingsTracksAcces>? Type136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetPlaylistsTracksAcces? Type137 { get; set; }
+        public global::SoundCloud.GetMeFollowingsTracksAcces? Type137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetTracksRelatedAcces>? Type138 { get; set; }
+        public global::SoundCloud.GetMeTracksSort? Type138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetTracksRelatedAcces? Type139 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetMeRepostsTracksAcces>? Type139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetSystemPlaylistsAcces>? Type140 { get; set; }
+        public global::SoundCloud.GetMeRepostsTracksAcces? Type140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetSystemPlaylistsAcces? Type141 { get; set; }
+        public global::SoundCloud.GetTracksBpm? Type141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetUsersPlaylistsAcces>? Type142 { get; set; }
+        public global::SoundCloud.GetTracksDuration? Type142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetUsersPlaylistsAcces? Type143 { get; set; }
+        public global::SoundCloud.GetTracksCreatedAt? Type143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetUsersTracksAcces>? Type144 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetTracksAcces>? Type144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetUsersTracksAcces? Type145 { get; set; }
+        public global::SoundCloud.GetTracksAcces? Type145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetUsersTracksSort? Type146 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetPlaylistsAcces>? Type146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetUsersLikesTracksAcces>? Type147 { get; set; }
+        public global::SoundCloud.GetPlaylistsAcces? Type147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetUsersLikesTracksAcces? Type148 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetPlaylistsTracksAcces>? Type148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::SoundCloud.GetUsersRepostsTracksAcces>? Type149 { get; set; }
+        public global::SoundCloud.GetPlaylistsTracksAcces? Type149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.GetUsersRepostsTracksAcces? Type150 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetTracksRelatedAcces>? Type150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>? Type151 { get; set; }
+        public global::SoundCloud.GetTracksRelatedAcces? Type151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.OneOf<global::SoundCloud.Playlists, global::System.Collections.Generic.IList<global::SoundCloud.Playlist>>? Type152 { get; set; }
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetSystemPlaylistsAcces>? Type152 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::SoundCloud.GetSystemPlaylistsAcces? Type153 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetUsersPlaylistsAcces>? Type154 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::SoundCloud.GetUsersPlaylistsAcces? Type155 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetUsersTracksAcces>? Type156 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::SoundCloud.GetUsersTracksAcces? Type157 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::SoundCloud.GetUsersTracksSort? Type158 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetUsersLikesTracksAcces>? Type159 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::SoundCloud.GetUsersLikesTracksAcces? Type160 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::SoundCloud.GetUsersRepostsTracksAcces>? Type161 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::SoundCloud.GetUsersRepostsTracksAcces? Type162 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.IList<global::SoundCloud.Track>>? Type163 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::SoundCloud.OneOf<global::SoundCloud.Playlists, global::System.Collections.Generic.IList<global::SoundCloud.Playlist>>? Type164 { get; set; }
 
         /// <summary>
         ///
@@ -671,114 +719,118 @@ namespace SoundCloud
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.Track>? ListType5 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.AllOf<global::SoundCloud.FollowersCollectionItemVariant1, global::SoundCloud.FollowersCollectionItemVariant2>>? ListType5 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.AllOf<global::SoundCloud.LikesPlaylistsCollectionItemVariant1, global::SoundCloud.LikesPlaylistsCollectionItemVariant2>>? ListType6 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.Track>? ListType6 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.AllOf<global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1, global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2>>? ListType7 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.AllOf<global::SoundCloud.LikesPlaylistsCollectionItemVariant1, global::SoundCloud.LikesPlaylistsCollectionItemVariant2>>? ListType7 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.SystemPlaylist>? ListType8 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.AllOf<global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant1, global::SoundCloud.LikesSystemPlaylistsCollectionItemVariant2>>? ListType8 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.Playlist>? ListType9 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.SystemPlaylist>? ListType9 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.ActivitiesCollectionItem>? ListType10 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.Playlist>? ListType10 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.WebProfile>? ListType11 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.ActivitiesCollectionItem>? ListType11 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.Comment>? ListType12 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.WebProfile>? ListType12 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetMeActivitiesAcces>? ListType13 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.Comment>? ListType13 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetMeActivitiesAllOwnAcces>? ListType14 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetMeActivitiesAcces>? ListType14 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetMeActivitiesTracksAcces>? ListType15 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetMeActivitiesAllOwnAcces>? ListType15 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetMeFeedAcces>? ListType16 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetMeActivitiesTracksAcces>? ListType16 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetMeFeedTracksAcces>? ListType17 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetMeFeedAcces>? ListType17 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetMeRecentlyPlayedTracksAcces>? ListType18 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetMeFeedTracksAcces>? ListType18 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetMeLikesTracksAcces>? ListType19 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetMeRecentlyPlayedTracksAcces>? ListType19 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetMeFollowingsTracksAcces>? ListType20 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetMeLikesTracksAcces>? ListType20 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetMeRepostsTracksAcces>? ListType21 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetMeFollowingsTracksAcces>? ListType21 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetTracksAcces>? ListType22 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetMeRepostsTracksAcces>? ListType22 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetPlaylistsAcces>? ListType23 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetTracksAcces>? ListType23 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetPlaylistsTracksAcces>? ListType24 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetPlaylistsAcces>? ListType24 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetTracksRelatedAcces>? ListType25 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetPlaylistsTracksAcces>? ListType25 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetSystemPlaylistsAcces>? ListType26 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetTracksRelatedAcces>? ListType26 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetUsersPlaylistsAcces>? ListType27 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetSystemPlaylistsAcces>? ListType27 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetUsersTracksAcces>? ListType28 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetUsersPlaylistsAcces>? ListType28 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetUsersLikesTracksAcces>? ListType29 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetUsersTracksAcces>? ListType29 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::SoundCloud.GetUsersRepostsTracksAcces>? ListType30 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetUsersLikesTracksAcces>? ListType30 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.List<global::SoundCloud.Track>>? ListType31 { get; set; }
+        public global::System.Collections.Generic.List<global::SoundCloud.GetUsersRepostsTracksAcces>? ListType31 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::SoundCloud.OneOf<global::SoundCloud.Playlists, global::System.Collections.Generic.List<global::SoundCloud.Playlist>>? ListType32 { get; set; }
+        public global::SoundCloud.OneOf<global::SoundCloud.Tracks, global::System.Collections.Generic.List<global::SoundCloud.Track>>? ListType32 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::SoundCloud.OneOf<global::SoundCloud.Playlists, global::System.Collections.Generic.List<global::SoundCloud.Playlist>>? ListType33 { get; set; }
     }
 }
