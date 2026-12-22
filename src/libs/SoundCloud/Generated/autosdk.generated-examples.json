@@ -160,7 +160,7 @@
       "Slug": "returns-a-list-of-users-who-are-following-the-authenticated-user",
       "Description": "Generated from OpenAPI examples.",
       "Language": "csharp",
-      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Me.ReturnsAListOfUsersWhoAreFollowingTheAuthenticatedUserAsync(\n    limit: 2\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/User/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
+      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Me.ReturnsAListOfUsersWhoAreFollowingTheAuthenticatedUserAsync(\n    limit: 2\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/UserWithFollowedAt/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
       "Format": "sdk",
       "OperationId": "ReturnsAListOfUsersWhoAreFollowingTheAuthenticatedUser",
       "Setup": "This example assumes \u0060using SoundCloud;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
@@ -523,7 +523,7 @@
       "Slug": "returns-a-list-of-user-s-followers",
       "Description": "Returns a list of users that follows (user_urn).",
       "Language": "csharp",
-      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Users.ReturnsAListOfUsersFollowersAsync(\n    userUrn: \u0022soundcloud:users:948745750\u0022,\n    limit: 2\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/User/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
+      "Code": "using var client = new SoundCloudClient(apiKey);\n\nvar response = await client.Users.ReturnsAListOfUsersFollowersAsync(\n    userUrn: \u0022soundcloud:users:948745750\u0022,\n    limit: 2\n);\n\n// Example response:\n// {\n//   \u0022collection\u0022: {\n//     \u0022$ref\u0022: \u0022#/components/examples/UserWithFollowedAt/value\u0022\n//   },\n//   \u0022next_href\u0022: \u0022https://api.soundcloud.com/collection?page_size=10\\u0026cursor=1234567\u0022\n// }",
       "Format": "sdk",
       "OperationId": "ReturnsAListOfUsersFollowers",
       "Setup": "This example assumes \u0060using SoundCloud;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
